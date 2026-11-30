@@ -1,0 +1,24 @@
+[
+  {
+    "id": "44257d15-041d-4626-998d-2402050c6e6c",
+    "class_id": "18cec796-aef3-4502-95c9-71950e879edc",
+    "name": "A",
+    "label": "SE Comp A",
+    "room": "Room 301",
+    "geo_lat": null,
+    "geo_lng": null,
+    "geo_radius_m": null,
+    "student_count": 9
+  },
+  {
+    "id": "1d6619e7-a970-4e51-8580-18dd77bbc590",
+    "class_id": "18cec796-aef3-4502-95c9-71950e879edc",
+    "name": "B",
+    "label": "SE Comp B",
+    "room": "Room 302",
+    "geo_lat": null,
+    "geo_lng": null,
+    "geo_radius_m": null,
+    "student_count": 9
+  }
+]

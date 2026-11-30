@@ -1,0 +1,38 @@
+[
+  {
+    "assignment_id": "bb6c6afe-6353-4b67-bc5d-6f060879b600",
+    "subject_id": "0b0c1ac0-ca30-49fc-b0a5-3e2869720de8",
+    "subject_code": "CS301",
+    "subject_name": "Data Structures",
+    "section_id": "44257d15-041d-4626-998d-2402050c6e6c",
+    "section_label": "SE Comp A",
+    "student_count": 9
+  },
+  {
+    "assignment_id": "1bf04646-0617-4b34-8d4d-b4c407b372bd",
+    "subject_id": "dab74431-b974-45b2-8ab7-abc3353261c1",
+    "subject_code": "CS303",
+    "subject_name": "Operating Systems",
+    "section_id": "44257d15-041d-4626-998d-2402050c6e6c",
+    "section_label": "SE Comp A",
+    "student_count": 9
+  },
+  {
+    "assignment_id": "b42d1ebe-79fd-4a8c-bd16-677f847dc9f1",
+    "subject_id": "0b0c1ac0-ca30-49fc-b0a5-3e2869720de8",
+    "subject_code": "CS301",
+    "subject_name": "Data Structures",
+    "section_id": "1d6619e7-a970-4e51-8580-18dd77bbc590",
+    "section_label": "SE Comp B",
+    "student_count": 9
+  },
+  {
+    "assignment_id": "41c7ced9-e1ec-46f9-bb83-920b7a11bd66",
+    "subject_id": "dab74431-b974-45b2-8ab7-abc3353261c1",
+    "subject_code": "CS303",
+    "subject_name": "Operating Systems",
+    "section_id": "1d6619e7-a970-4e51-8580-18dd77bbc590",
+    "section_label": "SE Comp B",
+    "student_count": 9
+  }
+]

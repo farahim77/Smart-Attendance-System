@@ -1,0 +1,15 @@
+{
+  "values": {
+    "min_attendance_percent": 75,
+    "qr_rotation_seconds": 10,
+    "qr_grace_windows": 1,
+    "default_session_minutes": 10,
+    "attempt_ttl_seconds": 120,
+    "face_required_default": true,
+    "face_similarity_threshold": null,
+    "face_max_retries": 3,
+    "faculty_can_approve_face": false,
+    "geofence_enabled": false,
+    "count_excused": true
+  }
+}

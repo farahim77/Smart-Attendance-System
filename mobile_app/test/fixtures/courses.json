@@ -1,0 +1,11 @@
+[
+  {
+    "id": "ac938cd8-5438-4cc2-9963-9fed7189abb8",
+    "department_id": "585b712d-64a1-4dad-80ea-9024a96f6ded",
+    "code": "BTECH-CE",
+    "name": "B.Tech Computer Engineering",
+    "duration_years": 4,
+    "total_semesters": 8,
+    "is_active": true
+  }
+]

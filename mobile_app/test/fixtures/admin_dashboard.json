@@ -1,0 +1,37 @@
+{
+  "total_students": 18,
+  "total_faculty": 2,
+  "total_departments": 1,
+  "total_classes": 1,
+  "today_sessions": 4,
+  "today_present": 0,
+  "today_absent": 0,
+  "average_percent": 81.8,
+  "min_percent": 75.0,
+  "monthly_trend": [
+    {
+      "month": "2026-06",
+      "percent": null
+    },
+    {
+      "month": "2026-07",
+      "percent": 81.6
+    },
+    {
+      "month": "2026-08",
+      "percent": 82.9
+    },
+    {
+      "month": "2026-09",
+      "percent": 80.2
+    },
+    {
+      "month": "2026-10",
+      "percent": 83.3
+    },
+    {
+      "month": "2026-11",
+      "percent": 80.7
+    }
+  ]
+}

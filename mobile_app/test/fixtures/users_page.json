@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "id": "a4ccb2fb-9816-4d8d-88ff-eb7ba436edc8",
+      "email": "student@demo.edu",
+      "full_name": "Aarav Patel",
+      "role": "student",
+      "is_active": true,
+      "must_change_password": false,
+      "last_login_at": "2026-11-30T23:07:57.157540+05:30",
+      "identifier": "SE-001",
+      "subtitle": "SE Comp A",
+      "profile_id": "ffc93f71-177a-4d63-98f3-df250e72f792"
+    },
+    {
+      "id": "11bbf6c9-abce-4ec6-9571-13f989dc6aac",
+      "email": "student14@demo.edu",
+      "full_name": "Aditya Rao",
+      "role": "student",
+      "is_active": true,
+      "must_change_password": false,
+      "last_login_at": null,
+      "identifier": "SE-014",
+      "subtitle": "SE Comp B",
+      "profile_id": "d638b6af-feef-4a1b-b86a-8c541fe4736d"
+    },
+    {
+      "id": "bdb69c44-4287-428c-80c4-3c4544ecc268",
+      "email": "student4@demo.edu",
+      "full_name": "Ananya Iyer",
+      "role": "student",
+      "is_active": true,
+      "must_change_password": false,
+      "last_login_at": null,
+      "identifier": "SE-004",
+      "subtitle": "SE Comp B",
+      "profile_id": "1e8a4eeb-ce15-45e1-8c89-92f369f6902d"
+    },
+    {
+      "id": "a7ae1110-605c-4a94-9565-88c3c590ec9e",
+      "email": "student5@demo.edu",
+      "full_name": "Arjun Nair",
+      "role": "student",
+      "is_active": true,
+      "must_change_password": false,
+      "last_login_at": null,
+      "identifier": "SE-005",
+      "subtitle": "SE Comp A",
+      "profile_id": "8713d417-8ba8-4f81-a169-bd0051cca898"
+    },
+    {
+      "id": "972ee240-c86d-4bae-921a-9c723e7a1ccc",
+      "email": "student2@demo.edu",
+      "full_name": "Diya Sharma",
+      "role": "student",
+      "is_active": true,
+      "must_change_password": false,
+      "last_login_at": null,
+      "identifier": "SE-002",
+      "subtitle": "SE Comp B",
+      "profile_id": "d2f03050-fbf9-4435-9a0e-ec52b00645c9"
+    }
+  ],
+  "total": 18,
+  "page": 1,
+  "page_size": 5
+}

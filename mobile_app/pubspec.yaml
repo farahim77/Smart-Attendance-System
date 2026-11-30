@@ -1,0 +1,32 @@
+name: smart_attendance
+description: Smart Attendance Management System - Android client.
+publish_to: 'none'
+version: 0.2.0+1
+
+environment:
+  sdk: ^3.6.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^3.0.0
+  # Navigation with role-based redirect guards
+  go_router: ^16.0.0
+  # HTTP client with interceptors (JWT attach + silent refresh)
+  dio: ^5.7.0
+  # Tokens stored in Android Keystore-backed storage
+  flutter_secure_storage: ^9.2.2
+  # Non-sensitive preferences only (theme, onboarding seen)
+  shared_preferences: ^2.3.2
+  # Date formatting
+  intl: ^0.20.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true

@@ -1,0 +1,110 @@
+[
+  {
+    "student_id": "ffc93f71-177a-4d63-98f3-df250e72f792",
+    "user_id": "a4ccb2fb-9816-4d8d-88ff-eb7ba436edc8",
+    "enrollment_id": "5151e04d-8439-4d49-9fec-3282e8c387e4",
+    "full_name": "Aarav Patel",
+    "email": "student@demo.edu",
+    "roll_number": "SE-001",
+    "is_active": true,
+    "conducted": 53,
+    "present": 53,
+    "percent": 100.0
+  },
+  {
+    "student_id": "a173e59a-9a9c-4b59-af70-a37c336a5ca1",
+    "user_id": "12496735-b960-4120-bd5d-94c5627302a4",
+    "enrollment_id": "a7fbe6e0-9abf-442e-a449-18e6044ac867",
+    "full_name": "Vivaan Gupta",
+    "email": "student3@demo.edu",
+    "roll_number": "SE-003",
+    "is_active": true,
+    "conducted": 53,
+    "present": 48,
+    "percent": 90.6
+  },
+  {
+    "student_id": "8713d417-8ba8-4f81-a169-bd0051cca898",
+    "user_id": "a7ae1110-605c-4a94-9565-88c3c590ec9e",
+    "enrollment_id": "242fa4df-40b6-4df9-8bd4-be717b1e9d06",
+    "full_name": "Arjun Nair",
+    "email": "student5@demo.edu",
+    "roll_number": "SE-005",
+    "is_active": true,
+    "conducted": 53,
+    "present": 43,
+    "percent": 81.1
+  },
+  {
+    "student_id": "2e453456-e6d4-42b1-9fea-2f230cb964e5",
+    "user_id": "93cbb87c-5002-4e36-a348-3816c7233794",
+    "enrollment_id": "ca569aad-49ff-411d-a2c1-6256cd187c69",
+    "full_name": "Kabir Singh",
+    "email": "student7@demo.edu",
+    "roll_number": "SE-007",
+    "is_active": true,
+    "conducted": 53,
+    "present": 41,
+    "percent": 77.4
+  },
+  {
+    "student_id": "7fabcd21-9e20-48e2-8295-a46069fa184c",
+    "user_id": "89b7ac36-ec4d-4071-a1e8-ef72e2636375",
+    "enrollment_id": "3e8ad6d6-c58e-46af-807b-f7f3b4b74886",
+    "full_name": "Rohan Desai",
+    "email": "student9@demo.edu",
+    "roll_number": "SE-009",
+    "is_active": true,
+    "conducted": 53,
+    "present": 35,
+    "percent": 66.0
+  },
+  {
+    "student_id": "1cd38692-7dc0-4bbb-bc78-d474b9742d22",
+    "user_id": "e2c75d09-7b9c-4e2d-a790-196b92c2754e",
+    "enrollment_id": "d222ab4c-3a20-4dce-930e-633ac21f7559",
+    "full_name": "Tanvi Mehta",
+    "email": "student11@demo.edu",
+    "roll_number": "SE-011",
+    "is_active": true,
+    "conducted": 53,
+    "present": 47,
+    "percent": 88.7
+  },
+  {
+    "student_id": "99293e36-bc70-47d1-aac1-c7fbe2cda7ba",
+    "user_id": "d5524792-d637-4d57-b27b-76cf2d42cdd6",
+    "enrollment_id": "0309d375-e1e3-4319-8d21-a15cd7e8f015",
+    "full_name": "Neha Pillai",
+    "email": "student13@demo.edu",
+    "roll_number": "SE-013",
+    "is_active": true,
+    "conducted": 53,
+    "present": 43,
+    "percent": 81.1
+  },
+  {
+    "student_id": "6313dbdf-7057-497a-bf7c-df7d2d213466",
+    "user_id": "4ed51d84-3a66-45b5-953f-ba94dfd4b652",
+    "enrollment_id": "808941fd-6788-429e-97d6-1c6dfa1b51a7",
+    "full_name": "Pooja Menon",
+    "email": "student15@demo.edu",
+    "roll_number": "SE-015",
+    "is_active": true,
+    "conducted": 53,
+    "present": 45,
+    "percent": 84.9
+  },
+  {
+    "student_id": "a845d05c-5cae-49b0-8155-05485d28675c",
+    "user_id": "04be3c3d-afd4-43a1-846a-ebb47d214350",
+    "enrollment_id": "11f77ab8-b0cc-484f-a506-15dfa60cb80e",
+    "full_name": "Riya Kapoor",
+    "email": "student17@demo.edu",
+    "roll_number": "SE-017",
+    "is_active": true,
+    "conducted": 53,
+    "present": 37,
+    "percent": 69.8
+  }
+]

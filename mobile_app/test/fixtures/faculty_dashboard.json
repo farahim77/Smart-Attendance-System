@@ -1,0 +1,110 @@
+{
+  "assigned_subjects": 2,
+  "assigned_sections": 2,
+  "total_students": 18,
+  "average_percent": 81.4,
+  "min_percent": 75.0,
+  "today_sessions": [
+    {
+      "id": "8876b93c-a49a-419a-bf09-907e2a6f53b8",
+      "subject_code": "CS301",
+      "subject_name": "Data Structures",
+      "section_label": "SE Comp A",
+      "starts_at": "2026-11-30T09:00:00+05:30",
+      "ends_at": "2026-11-30T10:00:00+05:30",
+      "status": "scheduled",
+      "present_count": 0,
+      "total_students": 9
+    },
+    {
+      "id": "1c85698c-3eb0-4e24-b06f-2e0160fe5188",
+      "subject_code": "CS301",
+      "subject_name": "Data Structures",
+      "section_label": "SE Comp B",
+      "starts_at": "2026-11-30T09:30:00+05:30",
+      "ends_at": "2026-11-30T10:30:00+05:30",
+      "status": "scheduled",
+      "present_count": 0,
+      "total_students": 9
+    },
+    {
+      "id": "6b01091a-9af5-4ff0-b006-c7b8b759f740",
+      "subject_code": "CS303",
+      "subject_name": "Operating Systems",
+      "section_label": "SE Comp A",
+      "starts_at": "2026-11-30T11:00:00+05:30",
+      "ends_at": "2026-11-30T12:00:00+05:30",
+      "status": "scheduled",
+      "present_count": 0,
+      "total_students": 9
+    },
+    {
+      "id": "b07710eb-ad3d-411b-89fc-90256a828dd4",
+      "subject_code": "CS303",
+      "subject_name": "Operating Systems",
+      "section_label": "SE Comp B",
+      "starts_at": "2026-11-30T11:30:00+05:30",
+      "ends_at": "2026-11-30T12:30:00+05:30",
+      "status": "scheduled",
+      "present_count": 0,
+      "total_students": 9
+    }
+  ],
+  "recent_sessions": [
+    {
+      "id": "83cc2d56-3033-4a08-9e70-50462979ff04",
+      "subject_code": "CS303",
+      "subject_name": "Operating Systems",
+      "section_label": "SE Comp B",
+      "starts_at": "2026-11-26T11:30:00+05:30",
+      "ends_at": "2026-11-26T12:30:00+05:30",
+      "status": "closed",
+      "present_count": 9,
+      "total_students": 9
+    },
+    {
+      "id": "5f989879-6b4c-4dfc-a312-d817ea64ac88",
+      "subject_code": "CS303",
+      "subject_name": "Operating Systems",
+      "section_label": "SE Comp A",
+      "starts_at": "2026-11-26T11:00:00+05:30",
+      "ends_at": "2026-11-26T12:00:00+05:30",
+      "status": "closed",
+      "present_count": 8,
+      "total_students": 9
+    },
+    {
+      "id": "06caae61-fd48-41a7-bee4-fc8596865576",
+      "subject_code": "CS301",
+      "subject_name": "Data Structures",
+      "section_label": "SE Comp B",
+      "starts_at": "2026-11-26T09:30:00+05:30",
+      "ends_at": "2026-11-26T10:30:00+05:30",
+      "status": "closed",
+      "present_count": 9,
+      "total_students": 9
+    },
+    {
+      "id": "efb43dd9-5dce-446a-9c70-2f55b13daac2",
+      "subject_code": "CS301",
+      "subject_name": "Data Structures",
+      "section_label": "SE Comp A",
+      "starts_at": "2026-11-26T09:00:00+05:30",
+      "ends_at": "2026-11-26T10:00:00+05:30",
+      "status": "closed",
+      "present_count": 8,
+      "total_students": 9
+    },
+    {
+      "id": "4901a1a1-01f7-4cf1-8625-65a5a58138ad",
+      "subject_code": "CS303",
+      "subject_name": "Operating Systems",
+      "section_label": "SE Comp B",
+      "starts_at": "2026-11-24T11:30:00+05:30",
+      "ends_at": "2026-11-24T12:30:00+05:30",
+      "status": "closed",
+      "present_count": 6,
+      "total_students": 9
+    }
+  ]
+}

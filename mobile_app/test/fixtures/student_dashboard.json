@@ -1,0 +1,104 @@
+{
+  "overall_percent": 96.7,
+  "conducted": 212,
+  "present": 205,
+  "absent": 4,
+  "pending_review": 3,
+  "min_percent": 75.0,
+  "subjects": [
+    {
+      "subject_id": "1abc7447-ca0d-495c-85b2-6bd27c7eb5be",
+      "code": "CS304",
+      "name": "Computer Networks",
+      "conducted": 53,
+      "present": 51,
+      "percent": 96.2
+    },
+    {
+      "subject_id": "0b0c1ac0-ca30-49fc-b0a5-3e2869720de8",
+      "code": "CS301",
+      "name": "Data Structures",
+      "conducted": 53,
+      "present": 53,
+      "percent": 100.0
+    },
+    {
+      "subject_id": "b493f9ea-2fab-4f99-9e07-279d0f0fa7fe",
+      "code": "CS302",
+      "name": "Database Management Systems",
+      "conducted": 53,
+      "present": 50,
+      "percent": 94.3
+    },
+    {
+      "subject_id": "dab74431-b974-45b2-8ab7-abc3353261c1",
+      "code": "CS303",
+      "name": "Operating Systems",
+      "conducted": 53,
+      "present": 51,
+      "percent": 96.2
+    }
+  ],
+  "recent": [
+    {
+      "session_id": "eccd32bb-0870-40f8-afbb-57b3282c256c",
+      "subject_name": "Computer Networks",
+      "starts_at": "2026-11-27T14:00:00+05:30",
+      "status": "present"
+    },
+    {
+      "session_id": "7fe91bba-2dcc-4b33-a3ef-c918146e444e",
+      "subject_name": "Database Management Systems",
+      "starts_at": "2026-11-27T10:00:00+05:30",
+      "status": "present"
+    },
+    {
+      "session_id": "5f989879-6b4c-4dfc-a312-d817ea64ac88",
+      "subject_name": "Operating Systems",
+      "starts_at": "2026-11-26T11:00:00+05:30",
+      "status": "present"
+    },
+    {
+      "session_id": "efb43dd9-5dce-446a-9c70-2f55b13daac2",
+      "subject_name": "Data Structures",
+      "starts_at": "2026-11-26T09:00:00+05:30",
+      "status": "present"
+    },
+    {
+      "session_id": "90ca63b9-284e-4110-8499-d914d6a9209c",
+      "subject_name": "Computer Networks",
+      "starts_at": "2026-11-25T14:00:00+05:30",
+      "status": "present"
+    },
+    {
+      "session_id": "500de7ca-4ce7-4604-94cd-4cca97da6f5d",
+      "subject_name": "Database Management Systems",
+      "starts_at": "2026-11-25T10:00:00+05:30",
+      "status": "present"
+    },
+    {
+      "session_id": "4fb5971a-4f7c-4540-ac96-385e1bcb5e52",
+      "subject_name": "Operating Systems",
+      "starts_at": "2026-11-24T11:00:00+05:30",
+      "status": "present"
+    },
+    {
+      "session_id": "76e22d93-838d-401a-9ac1-d399d5c0733e",
+      "subject_name": "Data Structures",
+      "starts_at": "2026-11-24T09:00:00+05:30",
+      "status": "present"
+    },
+    {
+      "session_id": "80587a04-9026-498e-a00e-12dd104a4d7f",
+      "subject_name": "Computer Networks",
+      "starts_at": "2026-11-23T14:00:00+05:30",
+      "status": "present"
+    },
+    {
+      "session_id": "957230e2-ec62-464c-b2b6-b19a50703bb2",
+      "subject_name": "Database Management Systems",
+      "starts_at": "2026-11-23T10:00:00+05:30",
+      "status": "present"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "0b0c1ac0-ca30-49fc-b0a5-3e2869720de8",
+    "course_id": "ac938cd8-5438-4cc2-9963-9fed7189abb8",
+    "code": "CS301",
+    "name": "Data Structures",
+    "semester": 3,
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "id": "b493f9ea-2fab-4f99-9e07-279d0f0fa7fe",
+    "course_id": "ac938cd8-5438-4cc2-9963-9fed7189abb8",
+    "code": "CS302",
+    "name": "Database Management Systems",
+    "semester": 3,
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "id": "dab74431-b974-45b2-8ab7-abc3353261c1",
+    "course_id": "ac938cd8-5438-4cc2-9963-9fed7189abb8",
+    "code": "CS303",
+    "name": "Operating Systems",
+    "semester": 3,
+    "credits": 4,
+    "is_active": true
+  },
+  {
+    "id": "1abc7447-ca0d-495c-85b2-6bd27c7eb5be",
+    "course_id": "ac938cd8-5438-4cc2-9963-9fed7189abb8",
+    "code": "CS304",
+    "name": "Computer Networks",
+    "semester": 3,
+    "credits": 4,
+    "is_active": true
+  }
+]
